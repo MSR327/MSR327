@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" role="img" aria-label="Srishanth. LLM inference and evals, MCP agents, RL">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+.a{animation:a 12s ease-in-out infinite alternate}
+.b{animation:b 14s ease-in-out infinite alternate}
+@keyframes a{from{transform:translate(-95px,-6px)}to{transform:translate(75px,6px)}}
+@keyframes b{from{transform:translate(95px,6px)}to{transform:translate(-75px,-6px)}}
+@media (prefers-reduced-motion:reduce){.a,.b{animation-play-state:paused}}
+</style>
+<defs><radialGradient id="p"><stop offset="0" stop-color="#58a6ff" stop-opacity=".5"/><stop offset=".5" stop-color="#58a6ff" stop-opacity="0.20"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient><radialGradient id="q"><stop offset="0" stop-color="#3fb950" stop-opacity=".5"/><stop offset=".5" stop-color="#3fb950" stop-opacity="0.20"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient></defs>
+<ellipse class="a" cx="300" cy="80" rx="200" ry="73" fill="url(#p)"/>
+<ellipse class="b" cx="300" cy="80" rx="200" ry="73" fill="url(#q)"/>
+<text x="300" y="88" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">Srishanth</text>
+<text x="300" y="122" font-size="19" fill="#9198a1">LLM inference and evals · MCP agents · RL</text>
+</svg>
