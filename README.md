@@ -9,9 +9,6 @@ I'm an Electrical Engineering student at IIT Kharagpur (class of 2027). I work o
 
 **MathWorks**, Engineering Development Intern (May to July 2026)
 
-- Built 5 AI skill plugins over MCP that write requirements, generate constraints, verify models and make guarded fixes. They work with any MCP-capable coding agent.
-- Automated 27 requirements across 6 subsystems and added 17 physics-based constraints for electric and hybrid vehicle models.
-
 ## 🔬 Small models, measured properly
 
 Three projects that build on each other: extract skills from job posts, match them to a resume, then shrink the LLM that explains the match.
