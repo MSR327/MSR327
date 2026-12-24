@@ -1,9 +1,5 @@
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Srishanth: LLM inference and evals, agents and reinforcement learning" width="100%">
-</picture>
-</p>
+# Hi, I'm Srishanth
+
 
 I'm an Electrical Engineering student at IIT Kharagpur (class of 2027). I work on **LLM inference and evals**, **agents over MCP**, and **reinforcement learning**.
 
@@ -39,12 +35,12 @@ Three projects that build on each other: extract skills from job posts, match th
 ## 🌱 Open source
 
 <!-- oss:start -->
-**1 merged · 4 in review**
+**2 merged · 3 in review**
 
 | Project | Contribution | Status |
 |---|---|---|
 | [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | [Type fixes across the built-in environments](https://github.com/Farama-Foundation/Gymnasium/pull/1958) | ✅ Merged |
-| [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | [`step(actions=...)` crash on vector environments](https://github.com/Farama-Foundation/Gymnasium/pull/1961) | 👀 In review |
+| [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | [`step(actions=...)` crash on vector environments](https://github.com/Farama-Foundation/Gymnasium/pull/1961) | ✅ Merged |
 | [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | [Type warnings on custom reset bounds](https://github.com/Farama-Foundation/Gymnasium/pull/1962) | 👀 In review |
 | [HighwayEnv](https://github.com/Farama-Foundation/HighwayEnv) | [Merge rewards follow the lane count](https://github.com/Farama-Foundation/HighwayEnv/pull/890) | 👀 In review |
 | [HighwayEnv](https://github.com/Farama-Foundation/HighwayEnv) | [Lane 0 and ego vehicle handling](https://github.com/Farama-Foundation/HighwayEnv/pull/891) | 👀 In review |
@@ -60,12 +56,3 @@ Three projects that build on each other: extract skills from job posts, match th
 **Tools I use:** Python, C++, SQL, MATLAB/Simulink · PyTorch, Transformers, MCP, CARLA · FastAPI, gRPC, PostgreSQL, Docker
 
 **Competitive programming:** Codeforces Pupil (max 1376) · CodeChef (max 1584)
-
-## 👾 My year, as an agent sees it
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
-  <img src="assets/agent-light.svg" alt="An agent collecting my contributions from the last year" width="100%">
-</picture>
-
-<sub>Redrawn daily by a GitHub Action in this repo.</sub>
