@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-  <img src="assets/name-light.svg" alt="Srishanth: LLM inference and evals, MCP agents, RL" width="100%">
+  <img src="assets/name-light.svg" alt="Srishanth: LLM inference and evals, MCP agents, RL. A small ghost floats around the name." width="100%">
 </picture>
 
 
@@ -33,11 +33,6 @@ Three projects that build on each other: extract skills from job posts, match th
 - **B.Tech thesis**: a car in CARLA that drives from camera, LiDAR and voice commands, using a 142K-parameter multimodal transformer trained with PPO.
 
 ## 🌱 Open source
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/game-dark.svg">
-  <img src="assets/game-light.svg" alt="A pixel character jumping over a bug" width="100%">
-</picture>
 
 <!-- oss:start -->
 **2 merged · 3 in review**
