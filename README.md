@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-  <img src="assets/name-light.svg" alt="Srishanth: LLM inference and evals, MCP agents, RL. A small ghost floats around the name." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ghost-dark.svg">
+  <img src="assets/ghost-light.svg" alt="Srishanth: LLM inference and evals, MCP agents, RL. A small ghost floats around the name." width="100%">
 </picture>
 
 
